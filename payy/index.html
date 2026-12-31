@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dompet Digital</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h2>Dompet Digital
+        </h2>
+        <span>Dompet Digital</span>
+    </header>
+
+    <main>
+        <section class="saldo">
+            <p>Saldo Anda</p>
+            <h1 id="saldo">Rp 100.000.000</h1>
+            <button onclick="toggleSaldo()">Lihat / Sembunyikan</button>
+        </section>
+
+        <section class="menu">
+            <button onclick="IsiSaldo()">💰<br>Top Up</button>
+            <button onclick="kirim()">📤<br>Kirim</button>
+            <button onclick="tampilkanQR()">▦<br>QRIS</button>
+            <button onclick="riwayat()">📋<br>Riwayat</button>
+        </section>
+
+        <section class="promo">
+            <h3>Selamat Datang!</h3>
+            <p>Gunakan Dompet Digital untuk simulasi transaksi digital.</p>
+        </section>
+
+        <section class="transaksi">
+            <h3>Transaksi Terakhir</h3>
+            <div id="daftarTransaksi">
+                <p>Belum ada transaksi.</p>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
